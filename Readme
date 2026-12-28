@@ -1,4 +1,5 @@
-#mall-system2-优惠券管理系统
+#mall-system2-优惠券管理新系统
 
+KEY="test123456";
 优惠规则：满100元总价打8折
 version:v0.1.0
